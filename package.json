@@ -1,0 +1,1 @@
+{"author":"Utsho Roy","dependencies":{"next":"^16.5.1","react":"^19.3.1","react-dom":"^19.3.1"},"description":"A responsive four-page website (Home, About, Services, Contact) built with the Next.js App Router.","engines":{"node":">=20.9.0"},"name":"nextjs-four-page-website","private":true,"scripts":{"build":"next build","dev":"next dev","start":"next start"},"version":"1.0.0"}

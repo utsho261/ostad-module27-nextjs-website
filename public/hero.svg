@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">NovaEdge Digital website dashboard</title>
+  <desc id="desc">A modern blue analytics dashboard showing website growth, charts and project cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="0.55" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#cffafe"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#1e3a8a" flood-opacity="0.18"/>
+    </filter>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1e3a8a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="1060" cy="105" r="190" fill="#93c5fd" opacity="0.28"/>
+  <circle cx="105" cy="805" r="220" fill="#67e8f9" opacity="0.24"/>
+  <circle cx="1015" cy="760" r="72" fill="#2563eb" opacity="0.10"/>
+  <g fill="#2563eb" opacity="0.16">
+    <circle cx="92" cy="126" r="7"/><circle cx="132" cy="126" r="7"/><circle cx="172" cy="126" r="7"/>
+    <circle cx="92" cy="166" r="7"/><circle cx="132" cy="166" r="7"/><circle cx="172" cy="166" r="7"/>
+    <circle cx="92" cy="206" r="7"/><circle cx="132" cy="206" r="7"/><circle cx="172" cy="206" r="7"/>
+  </g>
+
+  <!-- Browser / dashboard window -->
+  <g filter="url(#shadow)">
+    <rect x="150" y="118" width="900" height="650" rx="34" fill="url(#panel)"/>
+    <path d="M150 152a34 34 0 0 1 34-34h832a34 34 0 0 1 34 34v58H150z" fill="#0f172a"/>
+  </g>
+  <circle cx="198" cy="164" r="11" fill="#f87171"/>
+  <circle cx="234" cy="164" r="11" fill="#facc15"/>
+  <circle cx="270" cy="164" r="11" fill="#4ade80"/>
+  <rect x="330" y="143" width="500" height="42" rx="21" fill="#1e293b"/>
+  <circle cx="364" cy="164" r="8" fill="none" stroke="#67e8f9" stroke-width="4"/>
+  <path d="M370 170l10 10" stroke="#67e8f9" stroke-width="4" stroke-linecap="round"/>
+  <text x="392" y="172" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#cbd5e1">novaedge.example/dashboard</text>
+  <rect x="884" y="142" width="116" height="44" rx="22" fill="url(#brand)"/>
+  <text x="942" y="171" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Live</text>
+
+  <!-- Sidebar -->
+  <rect x="184" y="244" width="190" height="486" rx="24" fill="#eff6ff"/>
+  <rect x="210" y="272" width="52" height="52" rx="15" fill="url(#brand)"/>
+  <path d="M224 310V288l20 22V288" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="210" y="360" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" fill="#0f172a">NovaEdge</text>
+  <text x="210" y="390" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#64748b">Digital Studio</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">
+    <rect x="204" y="428" width="150" height="50" rx="16" fill="#2563eb"/>
+    <circle cx="232" cy="453" r="8" fill="#ffffff"/>
+    <text x="252" y="460" fill="#ffffff">Overview</text>
+
+    <circle cx="232" cy="519" r="8" fill="#94a3b8"/>
+    <text x="252" y="526" fill="#475569">Projects</text>
+
+    <circle cx="232" cy="579" r="8" fill="#94a3b8"/>
+    <text x="252" y="586" fill="#475569">Clients</text>
+
+    <circle cx="232" cy="639" r="8" fill="#94a3b8"/>
+    <text x="252" y="646" fill="#475569">Reports</text>
+  </g>
+
+  <!-- Main heading -->
+  <text x="420" y="286" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" fill="#0f172a">Website growth</text>
+  <text x="420" y="322" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#64748b">Traffic, conversions and project progress</text>
+  <rect x="842" y="252" width="164" height="52" rx="26" fill="#ecfeff" stroke="#a5f3fc"/>
+  <circle cx="872" cy="278" r="8" fill="#06b6d4"/>
+  <text x="890" y="286" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#155e75">This month</text>
+
+  <!-- KPI cards -->
+  <g filter="url(#softShadow)">
+    <rect x="420" y="352" width="176" height="118" rx="24" fill="#ffffff"/>
+    <rect x="614" y="352" width="176" height="118" rx="24" fill="#ffffff"/>
+    <rect x="808" y="352" width="198" height="118" rx="24" fill="#ffffff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="448" y="392" font-size="19" fill="#64748b">Visitors</text>
+    <text x="448" y="436" font-size="38" font-weight="800" fill="#0f172a">48.2K</text>
+    <text x="642" y="392" font-size="19" fill="#64748b">Conversion</text>
+    <text x="642" y="436" font-size="38" font-weight="800" fill="#0f172a">6.8%</text>
+    <text x="836" y="392" font-size="19" fill="#64748b">Projects</text>
+    <text x="836" y="436" font-size="38" font-weight="800" fill="#0f172a">60+</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">
+    <rect x="520" y="368" width="56" height="30" rx="15" fill="#dcfce7"/>
+    <text x="548" y="389" text-anchor="middle" fill="#166534">+24%</text>
+    <rect x="714" y="368" width="56" height="30" rx="15" fill="#dcfce7"/>
+    <text x="742" y="389" text-anchor="middle" fill="#166534">+12%</text>
+    <rect x="930" y="368" width="56" height="30" rx="15" fill="#dbeafe"/>
+    <text x="958" y="389" text-anchor="middle" fill="#1d4ed8">98%</text>
+  </g>
+
+  <!-- Chart -->
+  <rect x="420" y="500" width="586" height="230" rx="26" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="452" y="548" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#0f172a">Monthly performance</text>
+  <g stroke="#e2e8f0" stroke-width="2">
+    <line x1="452" y1="590" x2="974" y2="590"/>
+    <line x1="452" y1="632" x2="974" y2="632"/>
+    <line x1="452" y1="674" x2="974" y2="674"/>
+  </g>
+  <path d="M470 682 C545 650 575 606 645 622 C715 638 745 572 815 584 C880 595 915 548 962 558 L962 700 L470 700 Z" fill="#2563eb" opacity="0.13"/>
+  <path d="M470 682 C545 650 575 606 645 622 C715 638 745 572 815 584 C880 595 915 548 962 558" fill="none" stroke="url(#brand)" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#ffffff" stroke="#2563eb" stroke-width="6">
+    <circle cx="470" cy="682" r="11"/>
+    <circle cx="645" cy="622" r="11"/>
+    <circle cx="815" cy="584" r="11"/>
+    <circle cx="962" cy="558" r="11"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#94a3b8">
+    <text x="452" y="722">Jan</text>
+    <text x="612" y="722">Mar</text>
+    <text x="782" y="722">May</text>
+    <text x="936" y="722">Jul</text>
+  </g>
+
+  <!-- Floating badges -->
+  <g filter="url(#softShadow)">
+    <rect x="72" y="548" width="236" height="112" rx="28" fill="#ffffff"/>
+    <circle cx="124" cy="604" r="30" fill="#dcfce7"/>
+    <path d="M110 604l10 10 19-22" fill="none" stroke="#16a34a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="168" y="598" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#0f172a">Fast &amp; secure</text>
+    <text x="168" y="628" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#64748b">98 / 100 score</text>
+  </g>
+  <g filter="url(#softShadow)">
+    <rect x="902" y="76" width="226" height="104" rx="28" fill="#0f172a"/>
+    <circle cx="952" cy="128" r="29" fill="url(#brand)"/>
+    <path d="M938 128h28M952 114v28" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+    <text x="994" y="122" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="800" fill="#ffffff">New project</text>
+    <text x="994" y="150" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#cbd5e1">Ready to launch</text>
+  </g>
+</svg>
